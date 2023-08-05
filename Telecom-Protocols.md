@@ -1,7 +1,7 @@
 # Telecom Protocols in 5G  
 The telecom protocols that are being used in a 5G network setup for communication between two users, categorized by layer:  
 
-## Physical Layer (PHY):  
+## Physical Layer (PHY)  
 * **OFDM (Orthogonal Frequency Division Multiplexing)** is a method of transmitting data over a wireless channel by dividing the available bandwidth into a number of orthogonal subcarriers. This allows multiple users to share the same channel without interfering with each other.  
 * **SC-FDMA (Single Carrier Frequency Division Multiple Access)** is a similar technique that uses a single carrier to transmit data. This can be more efficient than OFDM in some cases, but it is not as widely used.
 * **NR (New Radio)** is the name of the radio technology used in 5G networks. It is based on OFDM, but it also includes a number of new features that improve performance and efficiency.
