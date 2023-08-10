@@ -1,31 +1,33 @@
 # Welcome to the Blockchain-Powered-eSIM wiki!
-Blockchain Powered eSIM is a concept of leveraging blockchain core components in eSIM infrastructure to allow users to do more than just communicate,
+Blockchain Powered eSIM is leveraging blockchain core components in eSIM infrastructure to allow users to do more than just communicate, 
   
 _Associating a person to a cryptographic identity in the similar manner a person gets associated to a mobile number._
   
 **The future of mobile connectivity?**, _maybe - maybe not_  
 
 Let's understand this with learning about features one may/can achieve with this concept:  
-* eSIM profiles on-chain management
-* more control on personal information
+
+* more control on personal information  
+* improved telecom protocols using advance cryptography
 * global interoperability
 * cross-industry integration
-* mass adoption in Blockchain Tech and in eSIM
-* resilience and redundant connectivity
+* mass adoption in Blockchain and in eSIM
+* resilience and redundant connectivity(have to make sure of this, otherwise it's not worthy right?)
 * protection against unauthorized commands or unknown sources
 * fraud prevention
 * improve business compliance with regulations
 * automating provisioning of eSIM profiles
 * phone mining   
 
-_**We are currently breaking down eSIM code base starting from OpenEUICC's (WIP) eSIM LPA (Local Profile Assistant) implementation for Android,**_  
-_**Simultaneously learning advance cryptography,**_  
+_**We are currently breaking down eSIM code base starting from OpenEUICC's (WIP) eSIM LPA (Local Profile Assistant) implementation for Android,**_   
 _**Aiming to improve the current telecom industry by making it more secure and open to everyone, considering complexities in mind.**_  
 _**We are seeking guidance from expert or discussions with people of interest.**_  
 
-# Topics of interest  
+# Hot topics:  
 
-* Identity Based Encryption
-* Zero Knowledge Proofs for creating identity management of end users
+* Identity Based Encryption  
+* Hierarchical Identity-Based Encryption (HIBE)
+* Zero Knowledge Proofs for identity management of end users
 * Zero Knowledge Proofs for improving telecommunications protocols starting from SIP(Session Initiation Protocol)
-* Trusted Execution Environment for combined tech 
+* Trusted Execution Environment for combined tech  
+* Network and Data Security Solutions for 6G
