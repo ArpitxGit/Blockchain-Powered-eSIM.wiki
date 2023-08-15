@@ -1,9 +1,11 @@
 Key cryptographic aspects/encryption/algorithms/protocols used in,  
 
-# GSM:  
+# GSM  
+
 GSM (Global System for Mobile Communications) is a standard for mobile telecommunications that includes various cryptographic aspects, encryption algorithms, and protocols to secure communication.  
 
-## 1. Authentication and Key Agreement (AKA):  
+## 1. Authentication and Key Agreement (AKA)  
+
 AKA is the primary authentication and key establishment protocol used in GSM networks.  
 It ensures the authenticity of the subscriber and helps establish a session key for secure communication between the mobile device and the network.  
 
@@ -18,12 +20,13 @@ If the responses are correct, the network can be confident that the mobile devic
 
 It helps to protect subscribers from unauthorized access to their accounts and data, also helps to prevent fraud and other malicious activities.
 
-## 2. Comp128 Algorithms:  
+## 2. Comp128 Algorithms  
+
 COMP128 is a family of proprietary algorithms used for generating the Authentication Response (RAND) during the AKA process. The most common variants are COMP128-1, COMP128-2, and COMP128-3. However, over time, security vulnerabilities were discovered in these algorithms.  
 
 * The COMP128-1 algorithm is considered weak because there is insufficient diffusion of small changes in the input.  
-This means that small changes in the input can have a large impact on the output, which makes it easier for attackers to guess the output. 
- 
+This means that small changes in the input can have a large impact on the output, which makes it easier for attackers to guess the output.
+
 * Practical attacks have been demonstrated that can recover the subscriber key from the SIM using COMP128-1.  
 This means that an attacker could gain unauthorized access to the subscriber's account and data.
 
@@ -32,12 +35,15 @@ However, they still have some security vulnerabilities.
 For example, it is possible to generate collisions between different inputs, which could be used to launch denial-of-service attacks.
 
 For these reasons, COMP128 is no longer considered to be a secure algorithm for generating the Authentication Response (RAND) during the AKA process. It has been replaced by more secure algorithms, such as Milenage.  
-Milenage is a family of algorithms that is used to generate the Authentication Response (RAND) during the AKA process.   
+Milenage is a family of algorithms that is used to generate the Authentication Response (RAND) during the AKA process.
+
 * Milenage is based on the Advanced Encryption Standard (AES) algorithm, which is one of the most secure encryption algorithms available.  
 * It also uses a number of other security features to protect against attacks.
 
-## 3. GSM Security Modes:  
+## 3. GSM Security Modes  
+
 GSM supports different security modes based on the level of security required. These modes include:  
+
 * No Security (no encryption or authentication):  
 This mode provides no security at all. There is no encryption or authentication, so anyone can listen in on calls or intercept data.
 
@@ -53,7 +59,8 @@ This mode is similar to A5/1, but it is considered to be weaker. It is not recom
 * A5/3 (encryption and authentication, the most secure option):  
 This mode is the most secure option available in GSM networks. It is based on the Advanced Encryption Standard (AES) algorithm, which is one of the most secure encryption algorithms available.
 
-## 4. Key Generation Center (KGC):  
+## 4. Key Generation Center (KGC)  
+
 The KGC is responsible for generating and distributing cryptographic keys in GSM networks. It generates the session keys used for encryption and decryption during communication.  
 
 * The KGC is a trusted third party that is not part of the GSM network.  
@@ -68,25 +75,31 @@ The KGC is responsible for generating and distributing cryptographic keys in GSM
 KGC maintains a master public/secret key pair (mpk, msk).  
 The KGC (implicitly) confirms the validity of each user ID and then issues an associated secret key skID using the master secret key msk.
 
-## 5. Subscriber Identity Module (SIM):  
+## 5. Subscriber Identity Module (SIM)  
+
 The SIM card stores important cryptographic keys and information, including the International Mobile Subscriber Identity (IMSI) and the secret Ki key.  
 These keys are used during the authentication process.
 
-## 6. Base Station Subsystem (BSS):  
+## 6. Base Station Subsystem (BSS)  
+
 The BSS includes the Base Transceiver Station (BTS) and the Base Station Controller (BSC).  
 It handles communication with mobile devices and initiates the authentication and encryption processes.
 
-## 7. Home Location Register (HLR) and Authentication Center (AuC):
+## 7. Home Location Register (HLR) and Authentication Center (AuC)
+
 The HLR stores subscriber information and the AuC generates the Authentication Vectors (RAND) used in the AKA process. These vectors are sent to the mobile device and the network to authenticate and establish secure communication.
 
-## 8. Temporary Mobile Subscriber Identity (TMSI):  
+## 8. Temporary Mobile Subscriber Identity (TMSI)  
+
 The TMSI is a temporary identifier assigned to a mobile device to enhance privacy by reducing the exposure of the IMSI during communication.  
 
-# 3G (UMTS - Universal Mobile Telecommunications System):  
+# 3G (UMTS - Universal Mobile Telecommunications System)  
 
-## 1. Authentication and Key Agreement (AKA):
+## 1. Authentication and Key Agreement (AKA)
+
 Similar to GSM, 3G UMTS networks also use AKA for authentication and key establishment.  
 It ensures subscriber authenticity and session key establishment.  
+
 * The AKA process in 3G UMTS networks is similar to the AKA process in GSM networks.  
 However, there are some differences.  
   * In 3G UMTS networks, the Authentication Center (AuC) is responsible for generating the keys that are used for the AKA authentication process.  
@@ -95,15 +108,18 @@ This helps to protect the authentication messages from being intercepted by atta
 * The AuC is a trusted third party that is not part of the 3G UMTS network.  
 This means that it cannot be compromised by an attacker who has gained access to the network.
 
-## 2. KASUMI Algorithm:
+## 2. KASUMI Algorithm
+
 KASUMI is used for encryption in 3G UMTS networks. It provides confidentiality and integrity of user data and signaling messages.  
 
-### KASUMI Cipher:  
+### KASUMI Cipher  
+
 KASUMI is a block cipher algorithm designed to provide strong encryption and security for UMTS networks.  
 It operates on blocks of data and employs a secret key to transform the input plaintext into ciphertext.  
 This ciphertext can then be transmitted securely over the network, ensuring that only authorized parties can decrypt and access the original data.
 
-### Confidentiality:
+### Confidentiality
+
 In the context of 3G UMTS networks, KASUMI is primarily used to achieve confidentiality.  
 When a user initiates communication (such as making a call or sending data), the data generated by the user's device is encrypted using KASUMI with session keys derived through the Authentication and Key Agreement (AKA) protocol.
 
@@ -135,32 +151,39 @@ This ICV is then encrypted along with the data using KASUMI and the session keys
 At the receiving end, the ICV is decrypted and verified using KASUMI and the session keys.
 If the calculated ICV matches the received ICV, it indicates that the data has not been tampered with during transmission.
 
-## 3. UMTS Security Algorithms:
+## 3. UMTS Security Algorithms
 
-### UEA1 (UMTS Encryption Algorithm 128-bit) and UEA2:  
-Used for encryption of user data in UMTS networks. 
+### UEA1 (UMTS Encryption Algorithm 128-bit) and UEA2  
+
+Used for encryption of user data in UMTS networks.
+
 * UEA1 and UEA2 are encryption algorithms employed in UMTS networks to provide confidentiality for user data.
 * UEA1 uses a 128-bit key length and UEA2 employs a 128-bit key length as well.
 * These algorithms transform the plaintext user data into ciphertext using the session keys established during the Authentication and Key Agreement (AKA) protocol.
 * The encrypted data is then transmitted over the network, safeguarding the privacy of the communication.
-### UIA1 (UMTS Integrity Algorithm 128-bit) and UIA2:
+
+### UIA1 (UMTS Integrity Algorithm 128-bit) and UIA2
+
 Used for message integrity protection.  
+
 * UIA1 and UIA2 are integrity algorithms used in UMTS networks to protect the integrity of messages and data.
 * UIA1 uses a 128-bit key length and UIA2 also utilizes a 128-bit key length.
 * These algorithms generate integrity check values (ICVs) for the transmitted messages.
 * The ICVs are computed using the session keys and the message data. This process ensures that the data remains unchanged during transmission.
 * At the receiving end, the ICVs are recalculated using the same algorithm and session keys. If the recalculated ICV matches the received ICV, it indicates that the message has not been tampered with.
 
-# 4G (LTE - Long-Term Evolution):  
+# 4G (LTE - Long-Term Evolution)  
 
-## 1. Authentication and Key Agreement (AKA):
+## 1. Authentication and Key Agreement (AKA)
+
 4G LTE networks use an enhanced version of AKA called EPS-AKA (Evolved Packet System-AKA). It includes mutual authentication and key establishment between the user equipment (UE) and the network.  
 
-### EPS-AKA (Evolved Packet System-AKA):  
+### EPS-AKA (Evolved Packet System-AKA)  
+
 EPS-AKA is the authentication and key agreement protocol used in 4G LTE networks.  
 It's an evolved version of the AKA protocol used in earlier mobile generations and is designed to address the security requirements of LTE's advanced features and architecture.
 
-### Features of EPS-AKA:
+### Features of EPS-AKA
 
 * Mutual Authentication:
 
@@ -181,7 +204,7 @@ Protection Against Attacks:
 EPS-AKA is designed to mitigate various security threats, including eavesdropping, impersonation attacks, and man-in-the-middle attacks.
 The mutual authentication process helps prevent unauthorized devices from gaining access to the network.  
 
-### Authentication and Key Agreement Process in EPS-AKA:
+### Authentication and Key Agreement Process in EPS-AKA
 
 * Authentication Vectors:
 
@@ -198,10 +221,11 @@ Key Generation:
 Upon successful authentication, EPS-AKA generates session keys (KeNB and KASME) that are used for encryption and integrity protection.
 These keys are unique to the UE and the specific communication session.
 
-## 2. Elliptic Curve Cryptography (ECC):
+## 2. Elliptic Curve Cryptography (ECC)
+
 ECC is used for key exchange and authentication in LTE networks, providing strong security with shorter key lengths compared to traditional RSA.  
 
-### Elliptic Curve Cryptography (ECC) in LTE Networks:
+### Elliptic Curve Cryptography (ECC) in LTE Networks
 
 * Key Exchange:
 
@@ -214,7 +238,7 @@ ECC is also used for authentication purposes in LTE networks.
 By using ECC-based digital signatures, devices can prove their authenticity and integrity to the network or other devices.  
 ECC's shorter key lengths make signature generation and verification faster and more efficient.
 
-### Advantages of ECC in LTE Networks:
+### Advantages of ECC in LTE Networks
 
 * Shorter Key Lengths:
 
@@ -240,14 +264,16 @@ ECC's resistance to various attacks makes it a reliable choice for securing comm
 ECC is considered more resistant to attacks based on quantum computers compared to traditional algorithms like RSA.
 This makes ECC a good choice for future-proofing the security of LTE networks.
 
-## 3. LTE Security Algorithms:  
+## 3. LTE Security Algorithms  
+
 * EEA1 (Encryption Algorithm 128-bit) and EEA2: Used for user data encryption.  
 * EIA1 (Integrity Algorithm 128-bit) and EIA2: Used for message integrity protection.
 
-## 4. LTE Security Modes:
+## 4. LTE Security Modes
+
 LTE supports different security modes similar to GSM, allowing different levels of encryption and integrity protection.
 
-# 5G: 
+# 5G
 
 1. Authentication and Key Agreement (AKA):
 5G networks use a more advanced version of AKA called 5G-AKA. It offers improved security and privacy features, including support for 5G-specific services.
@@ -256,6 +282,7 @@ LTE supports different security modes similar to GSM, allowing different levels 
 5G introduces the use of ECC for key exchange and authentication, along with the consideration of post-quantum cryptographic algorithms to prepare for quantum computing threats.
 
 3. 5G Security Algorithms:  
+
 * 1NEA1 (New Encryption Algorithm 128-bit) and NEA2: Used for user data encryption.
 * NIA1 (New Integrity Algorithm 128-bit) and NIA2: Used for message integrity protection.
 

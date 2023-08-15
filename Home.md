@@ -1,5 +1,6 @@
-# Welcome to the Blockchain-Powered-eSIM wiki!
-Blockchain Powered eSIM is leveraging blockchain core components in eSIM infrastructure to allow users to do more than just communicate, 
+# Welcome to the Blockchain-Powered-eSIM wiki
+
+Blockchain Powered eSIM is leveraging blockchain core components in eSIM infrastructure to allow users to do more than just communicate,
   
 _Associating a person to a cryptographic identity in the similar manner a person gets associated to a mobile number._
   
@@ -17,13 +18,13 @@ Let's understand this with learning about features one may/can achieve with this
 * fraud prevention
 * improve business compliance with regulations
 * automating provisioning of eSIM profiles
-* phone mining   
+* phone mining
 
-_**We are currently breaking down eSIM code base starting from OpenEUICC's (WIP) eSIM LPA (Local Profile Assistant) implementation for Android,**_   
+_**We are currently breaking down eSIM code base starting from OpenEUICC's (WIP) eSIM LPA (Local Profile Assistant) implementation for Android,**_
 _**Aiming to improve the current telecom industry by making it more secure and open to everyone, considering complexities in mind.**_  
 _**We are seeking guidance from expert or discussions with people of interest.**_  
 
-# Hot topics:  
+# Hot topics  
 
 * Identity Based Encryption  
 * Hierarchical Identity-Based Encryption (HIBE)

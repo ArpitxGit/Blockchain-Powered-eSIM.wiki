@@ -1,4 +1,5 @@
-# Security concerns In Telecom Industry:  
+# Security concerns In Telecom Industry  
+
 The Telecommunications Industry Must Adapt to Tackle a Diverse Set of Cyber Threats, Exploitation of Vulnerabilities, and Protect Critical Infrastructure.
 
 - **Increasing Cyber Attacks**: As technology advances, the telecom sector is experiencing a surge in cyber attacks. This industry controls critical national infrastructure, making the impact of successful attacks extensive and far-reaching.
