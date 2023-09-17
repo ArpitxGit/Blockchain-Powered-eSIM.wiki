@@ -95,6 +95,8 @@ The TMSI is a temporary identifier assigned to a mobile device to enhance privac
 
 # 3G (UMTS - Universal Mobile Telecommunications System)  
 
+---
+
 ## 1. Authentication and Key Agreement (AKA)
 
 Similar to GSM, 3G UMTS networks also use AKA for authentication and key establishment.  
