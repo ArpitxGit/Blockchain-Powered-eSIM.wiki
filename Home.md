@@ -13,7 +13,7 @@ Let's understand this with learning about features one may/can achieve with this
 * global interoperability
 * cross-industry integration
 * mass adoption in Blockchain and in eSIM
-* resilience and redundant connectivity(have to make sure of this, otherwise it's not worthy right?)
+* resilience and redundant connectivity(have to make sure of this, otherwise it's not worthy, right?)
 * protection against unauthorized commands or unknown sources
 * fraud prevention
 * improve business compliance with regulations
@@ -26,9 +26,8 @@ _**We are seeking guidance from expert or discussions with people of interest.**
 
 # Hot topics  
 
-* Identity Based Encryption  
-* Hierarchical Identity-Based Encryption (HIBE)
+* Identity Based Encryption [IBE](https://datatracker.ietf.org/doc/html/rfc5091) and Hierarchical Identity-Based Encryption (HIBE) 
 * Zero Knowledge Proofs for identity management of end users
-* Zero Knowledge Proofs for improving telecommunications protocols starting from SIP(Session Initiation Protocol)
-* Trusted Execution Environment for combined tech  
+* Cryptographic Identities, Authentication and Key management on behalf of end users' starting from Session Initiation Protocol [SIP](https://www.ietf.org/rfc/rfc3261.txt)
+* Trusted Execution Environment for combined tech
 * Network and Data Security Solutions for 6G
