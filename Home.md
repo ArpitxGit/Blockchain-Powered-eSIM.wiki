@@ -21,7 +21,7 @@ Let's understand this with learning about features one may/can achieve with this
 * phone mining
 
 _**We are currently breaking down eSIM code base starting from OpenEUICC's (WIP) eSIM LPA (Local Profile Assistant) implementation for Android,**_
-_**Aiming to improve the current telecom industry by making it more secure and open to everyone, considering complexities in mind.**_  
+_**Aiming to improve the current telecom industry by making it more secure and open to everyone, considering all the complexities in mind.**_  
 _**I hope we all are on the same page where we want our data packets to be encrypted by our key if the data is encrypted.**_  
 _**We are seeking guidance from expert or discussions with people of interest.**_  
 
