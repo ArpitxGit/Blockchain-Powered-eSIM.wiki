@@ -2,7 +2,7 @@
 
 Blockchain Powered eSIM is leveraging blockchain core components in eSIM infrastructure to allow users to do more than just communicate,
   
-_Associating a person to a cryptographic identity in the similar manner a person gets associated to a mobile number._
+_Associating a person to a cryptographic identity in the similar manner a person gets associated to a mobile number for accessing blockchain services at mobile device level with ease of simplicity as any other mobile service._
   
 **The future of mobile connectivity?**, _maybe - maybe not_  
 
