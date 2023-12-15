@@ -36,3 +36,23 @@ The user initiates a voice call using SIP (or similar protocol for voice over LT
 ### Cryptographic Identity: IPsec Security Associations (SA)
 ### Description:  
 Data transmission during the call is secured using IPsec, which establishes Security Associations (SA) for encryption and integrity checks. The SA ensures that user data is protected during transit.
+
+# Concerns?  
+1) verification of user credentials is transmitting sensitive data over the network?  
+2) in the negotiation of session keys, the user's device and the network possess the necessary credentials for secure communication is disclosed?  
+3) Is the data confidential in data transmission?  
+
+#### Answers that i got so far:  
+
+1) 5G networks aim to perform user authentication without directly transmitting sensitive information over the network.  
+Techniques like authentication vectors, challenge-response mechanisms, and cryptographic protocols are used to verify user credentials without exposing sensitive data like passwords or user identities during transmission.
+
+2) In the negotiation of session keys, the goal is to establish secure communication without revealing the actual credentials themselves. Protocols like the 5G Authentication and Key Agreement (AKA) protocol facilitate this negotiation securely.  
+While the process involves exchanging information to generate session keys, the sensitive user credentials aren't directly disclosed; instead, cryptographic mechanisms(not sure about the mechanism) are used to generate these keys securely.  
+
+3) Data transmission in 5G networks is designed to be confidential.  
+Protocols like IPsec are employed for encryption and integrity checks, ensuring that the data remains confidential and unaltered during transmission.  
+This encryption protects the actual content of the data, making it unreadable to unauthorized entities and ensuring its integrity throughout the transmission process.  
+
+### Takeaway:  
+All the cryptographic keys are stored in secure hardware modules or elements within devices (like SIM cards, secure enclaves, hardware security modules) that offer protection against unauthorized access. These storage mechanisms aim to prevent direct access to keys by applications or unauthorized entities, reducing the risk of key compromise. Additionally, session keys and temporary identifiers might have shorter lifespans to mitigate security risks in case of compromise or interception.
