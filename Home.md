@@ -18,6 +18,7 @@ Let's understand this with learning about features one may/can achieve with this
 * fraud prevention
 * improve business compliance with regulations
 * automating provisioning of eSIM profiles
+* sharing mobile resources with peers
 * phone mining
 
 _**We are currently breaking down eSIM code base starting from OpenEUICC's (WIP) eSIM LPA (Local Profile Assistant) implementation for Android,**_
