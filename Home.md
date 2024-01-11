@@ -19,7 +19,8 @@ Let's understand this with learning about features one may/can achieve with this
 * improve business compliance with regulations
 * automating provisioning of eSIM profiles
 * sharing mobile resources with peers
-* phone mining
+* Staking
+* phone mining(i don't think so it's possible, just listed this here if anyone have any idea around this and maybe possible once this layer is established)
 
 _**We are currently breaking down eSIM code base starting from OpenEUICC's (WIP) eSIM LPA (Local Profile Assistant) implementation for Android,**_
 _**Aiming to improve the current telecom industry by making it more secure and open to everyone, considering all the complexities in mind.**_  
